@@ -5,13 +5,15 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
-    <meta name="description" content="Elabrynth — band biography.">
+    <meta name="description" content="Elabrynth — meet the band.">
 
     <title>Elabrynth | Bio</title>
 
     <style>
 
-        * { box-sizing: border-box; }
+        * {
+            box-sizing: border-box;
+        }
 
         html, body {
             margin: 0;
@@ -59,7 +61,9 @@
             transition: color 0.3s ease;
         }
 
-        nav a:hover { color: #fff; }
+        nav a:hover {
+            color: #fff;
+        }
 
         nav a.active {
             color: #fff;
@@ -86,12 +90,30 @@
             margin: 0 0 40px;
         }
 
-        .placeholder {
+        /* Band members */
+
+        .band-members {
             text-align: center;
-            color: #aaa;
-            font-size: 13px;
-            letter-spacing: 4px;
-            padding: 40px 0;
+            padding: 20px 0;
+        }
+
+        .member {
+            margin-bottom: 40px;
+        }
+
+        .member h2 {
+            color: #fff;
+            font-size: 24px;
+            font-weight: 400;
+            letter-spacing: 3px;
+            margin: 0 0 10px;
+        }
+
+        .member p {
+            color: #999;
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin: 0;
         }
 
         /* Contact information */
@@ -117,7 +139,9 @@
             text-decoration: none;
         }
 
-        .contact a:hover { color: #fff; }
+        .contact a:hover {
+            color: #fff;
+        }
 
         /* Footer */
 
@@ -133,25 +157,39 @@
 
         @media (max-width: 600px) {
 
-            header { padding-top: 20px; }
+            header {
+                padding-top: 20px;
+            }
 
             .logo {
                 width: 85vw;
                 max-width: 350px;
             }
 
-            nav { gap: 15px; }
+            nav {
+                gap: 15px;
+            }
 
             nav a {
                 font-size: 11px;
                 letter-spacing: 2px;
             }
 
-            main { padding: 30px 15px; }
+            main {
+                padding: 30px 15px;
+            }
 
             h1 {
                 font-size: 18px;
                 margin-bottom: 25px;
+            }
+
+            .member h2 {
+                font-size: 22px;
+            }
+
+            .member p {
+                font-size: 13px;
             }
         }
 
@@ -202,40 +240,30 @@
 
         <h1>BIO</h1>
 
-        <!-- ADD BAND BIOGRAPHY HERE -->
+        <div class="band-members">
 
+            <!-- Wayne -->
 
-<div style="text-align: center; padding: 30px 0;">
+            <div class="member">
+                <h2>Wayne</h2>
+                <p>Guitar &amp; Vocals</p>
+            </div>
 
-    <div style="margin-bottom: 35px;">
-        <h2 style="font-size: 24px; font-weight: 400; letter-spacing: 3px; margin-bottom: 10px;">
-            Wayne
-        </h2>
-        <p style="color: #999; font-size: 14px; letter-spacing: 2px;">
-            Guitar &amp; Vocals
-        </p>
-    </div>
+            <!-- Dr. K -->
 
-    <div style="margin-bottom: 35px;">
-        <h2 style="font-size: 24px; font-weight: 400; letter-spacing: 3px; margin-bottom: 10px;">
-            Dr. K
-        </h2>
-        <p style="color: #999; font-size: 14px; letter-spacing: 2px;">
-            Drums
-        </p>
-    </div>
+            <div class="member">
+                <h2>Dr. K</h2>
+                <p>Drums</p>
+            </div>
 
-    <div style="margin-bottom: 35px;">
-        <h2 style="font-size: 24px; font-weight: 400; letter-spacing: 3px; margin-bottom: 10px;">
-            Museric
-        </h2>
-        <p style="color: #999; font-size: 14px; letter-spacing: 2px;">
-            Bass
-        </p>
-    </div>
+            <!-- Museric -->
 
-</div>
+            <div class="member">
+                <h2>Museric</h2>
+                <p>Bass</p>
+            </div>
 
+        </div>
 
     </main>
 
@@ -259,4 +287,3 @@
 
 </body>
 </html>
-
