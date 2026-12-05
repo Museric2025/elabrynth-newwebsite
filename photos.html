@@ -5,13 +5,15 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
-    <meta name="description" content="Elabrynth — band photographs.">
+    <meta name="description" content="Elabrynth — band photographs and concert posters.">
 
     <title>Elabrynth | Photos</title>
 
     <style>
 
-        * { box-sizing: border-box; }
+        * {
+            box-sizing: border-box;
+        }
 
         html, body {
             margin: 0;
@@ -59,7 +61,9 @@
             transition: color 0.3s ease;
         }
 
-        nav a:hover { color: #fff; }
+        nav a:hover {
+            color: #fff;
+        }
 
         nav a.active {
             color: #fff;
@@ -86,12 +90,114 @@
             margin: 0 0 40px;
         }
 
-        .placeholder {
-            text-align: center;
+        /* Masonry photo gallery */
+
+        .photo-gallery {
+            column-count: 3;
+            column-gap: 20px;
+        }
+
+        .photo {
+            display: block;
+            width: 100%;
+            padding: 0;
+            margin: 0 0 20px;
+            background: #111;
+            border: 1px solid #333;
+            break-inside: avoid;
+            overflow: hidden;
+            cursor: zoom-in;
+            transition: border-color 0.3s ease;
+        }
+
+        .photo img {
+            display: block;
+            width: 100%;
+            height: auto;
+            transition: opacity 0.3s ease;
+        }
+
+        .photo:hover {
+            border-color: #aaa;
+        }
+
+        .photo:hover img {
+            opacity: 0.85;
+        }
+
+        /* Full-screen photo viewer */
+
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 1000;
+            background: rgba(0, 0, 0, 0.97);
+            width: 100%;
+            height: 100%;
+            max-width: none;
+            max-height: none;
+            margin: 0;
+            padding: 0;
+            border: none;
+            color: #fff;
+        }
+
+        .lightbox[open] {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lightbox img {
+            display: block;
+            max-width: 85vw;
+            max-height: 85vh;
+            object-fit: contain;
+        }
+
+        .lightbox button {
+            position: absolute;
+            background: rgba(0, 0, 0, 0.6);
+            border: none;
+            color: #fff;
+            cursor: pointer;
+            padding: 12px 18px;
+            transition: color 0.3s ease;
+        }
+
+        .lightbox button:hover {
             color: #aaa;
-            font-size: 13px;
-            letter-spacing: 4px;
-            padding: 40px 0;
+        }
+
+        .close {
+            top: 15px;
+            right: 15px;
+            font-size: 36px;
+        }
+
+        .previous {
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 32px;
+        }
+
+        .next {
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 32px;
+        }
+
+        .photo-counter {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            font-size: 12px;
+            letter-spacing: 3px;
+            color: #aaa;
         }
 
         /* Contact information */
@@ -117,7 +223,9 @@
             text-decoration: none;
         }
 
-        .contact a:hover { color: #fff; }
+        .contact a:hover {
+            color: #fff;
+        }
 
         /* Footer */
 
@@ -129,29 +237,61 @@
             letter-spacing: 0.18em;
         }
 
+        /* Tablet layout */
+
+        @media (max-width: 1000px) {
+            .photo-gallery {
+                column-count: 2;
+            }
+        }
+
         /* Mobile layout */
 
         @media (max-width: 600px) {
 
-            header { padding-top: 20px; }
+            header {
+                padding-top: 20px;
+            }
 
             .logo {
                 width: 85vw;
                 max-width: 350px;
             }
 
-            nav { gap: 15px; }
+            nav {
+                gap: 15px;
+            }
 
             nav a {
                 font-size: 11px;
                 letter-spacing: 2px;
             }
 
-            main { padding: 30px 15px; }
+            main {
+                padding: 30px 15px;
+            }
 
             h1 {
                 font-size: 18px;
                 margin-bottom: 25px;
+            }
+
+            .photo-gallery {
+                column-count: 1;
+            }
+
+            .photo {
+                margin-bottom: 15px;
+            }
+
+            .lightbox img {
+                max-width: 95vw;
+                max-height: 80vh;
+            }
+
+            .previous, .next {
+                font-size: 25px;
+                padding: 10px;
             }
         }
 
@@ -202,11 +342,41 @@
 
         <h1>PHOTOS</h1>
 
-        <!-- ADD PHOTO GALLERY HERE -->
-
-        <p class="placeholder">COMING SOON</p>
+        <div class="photo-gallery" id="gallery"></div>
 
     </main>
+
+    <!-- Full-screen photo viewer -->
+
+    <dialog class="lightbox"
+            id="lightbox"
+            aria-label="Photo viewer">
+
+        <button class="close"
+                id="closeButton"
+                aria-label="Close photo viewer">
+            &times;
+        </button>
+
+        <button class="previous"
+                id="previousButton"
+                aria-label="Previous photo">
+            &#10094;
+        </button>
+
+        <img id="lightboxImage" alt="">
+
+        <button class="next"
+                id="nextButton"
+                aria-label="Next photo">
+            &#10095;
+        </button>
+
+        <div class="photo-counter"
+             id="photoCounter"
+             aria-live="polite"></div>
+
+    </dialog>
 
     <div class="contact">
 
@@ -226,6 +396,155 @@
 
     <footer>ELABRYNTH.COM</footer>
 
+    <script>
+
+        /* TOTAL NUMBER OF PHOTOS */
+
+        const totalPhotos = 12;
+
+        const photos = Array.from(
+            { length: totalPhotos },
+            (_, i) => `photo${i + 1}.png`
+        );
+
+        const gallery = document.getElementById("gallery");
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImage = document.getElementById("lightboxImage");
+        const photoCounter = document.getElementById("photoCounter");
+
+        let currentPhoto = 0;
+        let previousFocus = null;
+
+        /* Create the photo gallery */
+
+        photos.forEach((filename, index) => {
+
+            const button = document.createElement("button");
+
+            button.className = "photo";
+            button.type = "button";
+            button.setAttribute(
+                "aria-label",
+                `Enlarge gallery image ${index + 1}`
+            );
+
+            const image = document.createElement("img");
+
+            image.src = filename;
+            image.alt = `Elabrynth gallery image ${index + 1}`;
+            image.loading = "lazy";
+            image.decoding = "async";
+
+            button.appendChild(image);
+
+            button.addEventListener("click", () => {
+                openLightbox(index);
+            });
+
+            gallery.appendChild(button);
+
+        });
+
+        /* Display selected photograph */
+
+        function showPhoto(index) {
+
+            currentPhoto =
+                (index + photos.length) % photos.length;
+
+            lightboxImage.src = photos[currentPhoto];
+
+            lightboxImage.alt =
+                `Elabrynth gallery image ${currentPhoto + 1}`;
+
+            photoCounter.textContent =
+                `${currentPhoto + 1} / ${photos.length}`;
+
+        }
+
+        /* Open and close the viewer */
+
+        function openLightbox(index) {
+
+            previousFocus = document.activeElement;
+
+            showPhoto(index);
+
+            lightbox.showModal();
+
+            document.body.style.overflow = "hidden";
+
+            document.getElementById("closeButton").focus();
+
+        }
+
+        function closeLightbox() {
+            lightbox.close();
+        }
+
+        lightbox.addEventListener("close", () => {
+
+            document.body.style.overflow = "";
+
+            if (previousFocus) {
+                previousFocus.focus();
+            }
+
+        });
+
+        /* Previous and next photographs */
+
+        function previousPhoto() {
+            showPhoto(currentPhoto - 1);
+        }
+
+        function nextPhoto() {
+            showPhoto(currentPhoto + 1);
+        }
+
+        document.getElementById("closeButton")
+            .addEventListener("click", closeLightbox);
+
+        document.getElementById("previousButton")
+            .addEventListener("click", previousPhoto);
+
+        document.getElementById("nextButton")
+            .addEventListener("click", nextPhoto);
+
+        /* Keyboard controls */
+
+        document.addEventListener("keydown", (event) => {
+
+            if (!lightbox.open) return;
+
+            if (event.key === "ArrowLeft") {
+                event.preventDefault();
+                previousPhoto();
+            }
+
+            if (event.key === "ArrowRight") {
+                event.preventDefault();
+                nextPhoto();
+            }
+
+            if (event.key === "Escape") {
+                event.preventDefault();
+                closeLightbox();
+            }
+
+        });
+
+        /* Click outside the photograph to close */
+
+        lightbox.addEventListener("click", (event) => {
+
+            if (event.target === lightbox) {
+                closeLightbox();
+            }
+
+        });
+
+    </script>
+
 </body>
 </html>
-
