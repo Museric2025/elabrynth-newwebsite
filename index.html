@@ -102,6 +102,21 @@
             color: #fff;
         }
 
+        /* Facebook icon */
+
+        .facebook-link {
+            display: inline-flex;
+            margin-top: 20px;
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+
+        .facebook-link:hover {
+            color: #fff;
+            transform: scale(1.15);
+        }
+
         /* Photography credit */
 
         .photo-credit {
@@ -131,6 +146,7 @@
         /* Mobile layout */
 
         @media (max-width: 768px) {
+
             body {
                 background-size: 100% auto;
                 background-position: center;
@@ -159,31 +175,6 @@
             .contact-email {
                 animation-delay: 0.4s;
             }
-
-<a href="https://www.facebook.com/profile.php?id=61573963062608"
-   class="facebook-link"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Elabrynth on Facebook">
-
-    <svg xmlns="http://www.w3.org/2000/svg"
-         width="30"
-         height="30"
-         viewBox="0 0 24 24"
-         fill="currentColor"
-         aria-hidden="true">
-
-        <path d="M24 12.073C24 5.405 18.627 0 12 0S0
-        5.405 0 12.073C0 18.099 4.388 23.094 10.125
-        24v-8.437H7.078v-3.49h3.047V9.413c0-3.025
-        1.792-4.697 4.533-4.697 1.312 0 2.686.236
-        2.686.236v2.971h-1.513c-1.491 0-1.956.931
-        -1.956 1.887v2.263h3.328l-.532 3.49h-2.796V24
-        C19.612 23.094 24 18.099 24 12.073z"/>
-
-    </svg>
-
-</a>
 
             .photo-credit {
                 animation-delay: 0.6s;
@@ -224,6 +215,33 @@
         <a href="mailto:admin@elabrynth.com"
            class="contact-email">
             admin@elabrynth.com
+        </a>
+
+        <!-- Facebook link -->
+
+        <a href="https://www.facebook.com/profile.php?id=61573963062608"
+           class="facebook-link"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Elabrynth on Facebook">
+
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 width="30"
+                 height="30"
+                 viewBox="0 0 24 24"
+                 fill="currentColor"
+                 aria-hidden="true">
+
+                <path d="M24 12.073C24 5.405 18.627 0 12 0S0
+                5.405 0 12.073C0 18.099 4.388 23.094 10.125
+                24v-8.437H7.078v-3.49h3.047V9.413c0-3.025
+                1.792-4.697 4.533-4.697 1.312 0 2.686.236
+                2.686.236v2.971h-1.513c-1.491 0-1.956.931
+                -1.956 1.887v2.263h3.328l-.532 3.49h-2.796V24
+                C19.612 23.094 24 18.099 24 12.073z"/>
+
+            </svg>
+
         </a>
 
         <a href="https://www.keithclarkphotography.com/"
