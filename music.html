@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
-    <meta name="description" content="Music and videos from Elabrynth.">
+    <meta name="description" content="Music videos and live performances from Elabrynth.">
 
     <title>Elabrynth | Music</title>
 
@@ -88,6 +88,27 @@
             letter-spacing: 0.48em;
             text-indent: 0.48em;
             margin: 0 0 40px;
+        }
+
+        /* Section headings */
+
+        h2 {
+            text-align: center;
+            font-size: 16px;
+            font-weight: 400;
+            letter-spacing: 0.35em;
+            text-indent: 0.35em;
+            color: #ccc;
+            margin: 0 0 30px;
+        }
+
+        .music-section {
+            margin-bottom: 50px;
+        }
+
+        .live-section {
+            border-top: 1px solid #333;
+            padding-top: 40px;
         }
 
         /* Video gallery */
@@ -206,6 +227,11 @@
                 margin-bottom: 25px;
             }
 
+            h2 {
+                font-size: 14px;
+                margin-bottom: 25px;
+            }
+
             .video-gallery {
                 grid-template-columns: 1fr;
                 gap: 25px;
@@ -259,77 +285,187 @@
 
         <h1>MUSIC</h1>
 
-        <div class="video-gallery">
+        <!-- MUSIC VIDEOS SECTION -->
 
-            <!-- VIDEO 1 -->
+        <section class="music-section">
 
-            <div class="video">
+            <h2>MUSIC VIDEOS</h2>
 
-                <iframe
-                    src="https://www.youtube-nocookie.com/embed/Ztmt_yFtPzc"
-                    title="Elabrynth video 1"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
+            <div class="video-gallery">
 
-                <a class="video-link"
-                   href="https://www.youtube.com/watch?v=Ztmt_yFtPzc"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    WATCH ON YOUTUBE
-                </a>
+                <!-- MUSIC VIDEO 1 -->
+
+                <div class="video">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/Ztmt_yFtPzc"
+                        title="Elabrynth music video 1"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <a class="video-link"
+                       href="https://www.youtube.com/watch?v=Ztmt_yFtPzc"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        WATCH ON YOUTUBE
+                    </a>
+
+                </div>
+
+                <!-- MUSIC VIDEO 2 -->
+
+                <div class="video">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/EZGbWzPk0gY"
+                        title="Elabrynth music video 2"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <a class="video-link"
+                       href="https://www.youtube.com/watch?v=EZGbWzPk0gY"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        WATCH ON YOUTUBE
+                    </a>
+
+                </div>
+
+                <!-- MUSIC VIDEO 3 -->
+
+                <div class="video">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/qiJP_Tw8o1k"
+                        title="Elabrynth music video 3"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <a class="video-link"
+                       href="https://www.youtube.com/watch?v=qiJP_Tw8o1k"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        WATCH ON YOUTUBE
+                    </a>
+
+                </div>
+
+                <!-- ADD FUTURE MUSIC VIDEOS HERE -->
 
             </div>
 
-            <!-- VIDEO 2 -->
+        </section>
 
-            <div class="video">
+        <!-- LIVE MUSIC SECTION -->
 
-                <iframe
-                    src="https://www.youtube-nocookie.com/embed/EZGbWzPk0gY"
-                    title="Elabrynth video 2"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
+        <section class="music-section live-section">
 
-                <a class="video-link"
-                   href="https://www.youtube.com/watch?v=EZGbWzPk0gY"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    WATCH ON YOUTUBE
-                </a>
+            <h2>LIVE MUSIC</h2>
+
+            <div class="video-gallery">
+
+                <!-- LIVE VIDEO 1 -->
+
+                <div class="video">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/IoHk6N54ctE"
+                        title="Elabrynth live performance 1"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <a class="video-link"
+                       href="https://www.youtube.com/watch?v=IoHk6N54ctE"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        WATCH ON YOUTUBE
+                    </a>
+
+                </div>
+
+                <!-- LIVE VIDEO 2 -->
+
+                <div class="video">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/LCbq0dIOUMI"
+                        title="Elabrynth live performance 2"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <a class="video-link"
+                       href="https://www.youtube.com/watch?v=LCbq0dIOUMI"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        WATCH ON YOUTUBE
+                    </a>
+
+                </div>
+
+                <!-- LIVE VIDEO 3 -->
+
+                <div class="video">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/bH7Y4u0ElhE"
+                        title="Elabrynth live performance 3"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <a class="video-link"
+                       href="https://www.youtube.com/watch?v=bH7Y4u0ElhE"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        WATCH ON YOUTUBE
+                    </a>
+
+                </div>
+
+                <!-- LIVE VIDEO 4 -->
+
+                <div class="video">
+
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/SbJaI6WYFQ0"
+                        title="Elabrynth live performance 4"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                    <a class="video-link"
+                       href="https://www.youtube.com/watch?v=SbJaI6WYFQ0"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        WATCH ON YOUTUBE
+                    </a>
+
+                </div>
+
+                <!-- ADD FUTURE LIVE VIDEOS HERE -->
 
             </div>
 
-            <!-- VIDEO 3 -->
-
-            <div class="video">
-
-                <iframe
-                    src="https://www.youtube-nocookie.com/embed/qiJP_Tw8o1k"
-                    title="Elabrynth video 3"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen>
-                </iframe>
-
-                <a class="video-link"
-                   href="https://www.youtube.com/watch?v=qiJP_Tw8o1k"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    WATCH ON YOUTUBE
-                </a>
-
-            </div>
-
-            <!-- ADD FUTURE VIDEOS HERE -->
-
-        </div>
+        </section>
 
     </main>
 
