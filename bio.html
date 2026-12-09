@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
-    <meta name="description" content="Elabrynth — meet the band.">
+    <meta name="description" content="Elabrynth — the story behind the band.">
 
     <title>Elabrynth | Bio</title>
 
@@ -88,6 +88,34 @@
             letter-spacing: 0.48em;
             text-indent: 0.48em;
             margin: 0 0 40px;
+        }
+
+        /* Band biography */
+
+        .biography {
+            max-width: 850px;
+            margin: 0 auto;
+            color: #ccc;
+            font-size: 16px;
+            line-height: 1.85;
+            letter-spacing: 0.3px;
+        }
+
+        .biography p {
+            margin: 0 0 24px;
+        }
+
+        .biography p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Section divider */
+
+        .section-divider {
+            max-width: 850px;
+            margin: 50px auto 40px;
+            border: none;
+            border-top: 1px solid #333;
         }
 
         /* Band members */
@@ -176,12 +204,25 @@
             }
 
             main {
-                padding: 30px 15px;
+                padding: 30px 20px;
             }
 
             h1 {
                 font-size: 18px;
                 margin-bottom: 25px;
+            }
+
+            .biography {
+                font-size: 15px;
+                line-height: 1.8;
+            }
+
+            .biography p {
+                margin-bottom: 22px;
+            }
+
+            .section-divider {
+                margin: 35px auto 25px;
             }
 
             .member h2 {
@@ -240,23 +281,78 @@
 
         <h1>BIO</h1>
 
-        <div class="band-members">
+        <!-- Band biography -->
 
-            <!-- Wayne -->
+        <article class="biography">
+
+            <p>
+                With members migrating from the red sands of PEI,
+                thousands of miles away, many years ago, to the
+                depths of East Van and beyond, Elabrynth is a
+                collaboration of best friends and a musical journey
+                that has spanned over 30 years.
+            </p>
+
+            <p>
+                Wayne Powell, on guitar and vocals, moved to
+                Vancouver in 1991 with his band Socratic Method
+                and pursued many incarnations of that band,
+                which included, at times, Eric Larsen
+                (bass and vocals), for ten years until changes
+                came and Wayne formed the East Van punk trio
+                Vitamin Voodoo with Keith Mitchell on drums
+                and Chris Comeau on bass.
+            </p>
+
+            <p>
+                To make a very long, crazy story short, in 2022,
+                Wayne, Keith and Eric reunited and formed
+                Elabrynth with guitarist Darren McQuaid, who,
+                after a year in the band, departed, leaving them
+                as a three-piece, which has stood to this day.
+            </p>
+
+            <p>
+                Elabrynth has since played many shows around
+                the Lower Mainland and Fraser Valley over the
+                past few years. They are also now in the process
+                of completing a long-endured DIY debut album,
+                which is nearing completion and will be released
+                on vinyl.
+            </p>
+
+            <p>
+                The sound of the band stems from a collective
+                deep root in classic rock, a very strong
+                connection to early traditional metal, a wild,
+                raw spirit of punk rock, and the desire to strive
+                to be as original as possible. Elabrynth constantly
+                experiments with sounds and styles that are not
+                always something you can easily pin down.
+            </p>
+
+            <p>
+                We love writing, recording, and playing live.
+                It's what we do. We hope you enjoy our experience.
+            </p>
+
+        </article>
+
+        <hr class="section-divider">
+
+        <!-- Band members -->
+
+        <div class="band-members">
 
             <div class="member">
                 <h2>Wayne</h2>
                 <p>Guitar &amp; Vocals</p>
             </div>
 
-            <!-- Dr. K -->
-
             <div class="member">
                 <h2>Dr. K</h2>
                 <p>Drums</p>
             </div>
-
-            <!-- Museric -->
 
             <div class="member">
                 <h2>Museric</h2>
